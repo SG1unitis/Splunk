@@ -1,6 +1,6 @@
 # Splunk Lab — détection Windows et supervision
 
-Home lab : collecte Windows, normalisation CIM, détection, alertes, API REST, Deployment Server et supervision. Ce n'est pas une architecture de production.
+Home lab : collecte Windows, normalisation CIM, détection, alertes, API REST, Deployment Server et supervision. 
 
 ## Architecture
 
@@ -41,4 +41,4 @@ evidence/     captures du lab
 
 ## Limites connues
 
-La plateforme du lab ignorait près de la moitié des recherches planifiées au moment des captures : les alertes ne sont pas fiables tant que ce point n'est pas traité.
+La plateforme du lab ignorait près de la moitié des recherches planifiées au moment des captures : ce point est en cours de correction.
