@@ -1,0 +1,4 @@
+index=_internal source=*scheduler.log* status=skipped earliest=-24h
+| stats count latest(_time) AS dernier by app savedsearch_name reason
+| convert ctime(dernier)
+| sort - count
